@@ -1,0 +1,11 @@
+{
+  "name": "workspace-incident-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Workspace incident tracker monorepo",
+  "scripts": {
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix server && npm run build --prefix client"
+  }
+}
